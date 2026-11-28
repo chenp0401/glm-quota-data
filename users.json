@@ -1,8 +1,8 @@
 {
   "ok": true,
   "schema": 10,
-  "updated_ms": 1795872611000,
-  "updated_str": "2026-11-28 21:30:11",
+  "updated_ms": 1795874410000,
+  "updated_str": "2026-11-28 22:00:10",
   "plans": [
     {
       "key": "glm",
@@ -67,10 +67,10 @@
     },
     "qwen": {
       "5h": {
-        "start": 1795854611,
-        "end": 1795872611,
-        "start_str": "11-28 16:30",
-        "end_str": "11-28 21:30",
+        "start": 1795856410,
+        "end": 1795874410,
+        "start_str": "11-28 17:00",
+        "end_str": "11-28 22:00",
         "rolling": true
       },
       "7d": null,
@@ -101,7 +101,7 @@
         }
       },
       "qwen": {
-        "requests_5h": 151,
+        "requests_5h": 143,
         "requests_7d": null,
         "requests_30d": null
       },
@@ -113,32 +113,32 @@
     {
       "label": "849***",
       "glm": {
-        "requests_5h": 805,
-        "requests_7d": 4919,
-        "weighted_5h": 298.8,
-        "weighted_7d": 2146.2,
+        "requests_5h": 881,
+        "requests_7d": 4995,
+        "weighted_5h": 343.7,
+        "weighted_7d": 2191.1,
         "detail_5h": {
           "glm-5.3-flash": {
             "peak": 0,
-            "off_peak": 790,
-            "weighted": 285.9
+            "off_peak": 834,
+            "weighted": 301.9
           },
           "glm-5.4": {
             "peak": 0,
-            "off_peak": 15,
-            "weighted": 12.9
+            "off_peak": 47,
+            "weighted": 41.9
           }
         },
         "detail_7d": {
           "glm-5.3-flash": {
             "peak": 318,
-            "off_peak": 4337,
-            "weighted": 1915.1
+            "off_peak": 4381,
+            "weighted": 1931.1
           },
           "glm-5.4": {
             "peak": 0,
-            "off_peak": 233,
-            "weighted": 191.8
+            "off_peak": 265,
+            "weighted": 220.7
           },
           "glm-5.3": {
             "peak": 0,
@@ -148,7 +148,7 @@
         }
       },
       "qwen": {
-        "requests_5h": 76,
+        "requests_5h": 82,
         "requests_7d": null,
         "requests_30d": null
       },
