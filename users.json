@@ -1,8 +1,8 @@
 {
   "ok": true,
   "schema": 10,
-  "updated_ms": 1796018409000,
-  "updated_str": "2026-11-30 14:00:09",
+  "updated_ms": 1796020211000,
+  "updated_str": "2026-11-30 14:30:11",
   "plans": [
     {
       "key": "glm",
@@ -67,10 +67,10 @@
     },
     "qwen": {
       "5h": {
-        "start": 1796000409,
-        "end": 1796018409,
-        "start_str": "11-30 09:00",
-        "end_str": "11-30 14:00",
+        "start": 1796002211,
+        "end": 1796020211,
+        "start_str": "11-30 09:30",
+        "end_str": "11-30 14:30",
         "rolling": true
       },
       "7d": null,
@@ -81,27 +81,27 @@
     {
       "label": "hzq***",
       "glm": {
-        "requests_5h": 81,
-        "requests_7d": 5471,
-        "weighted_5h": 52.5,
-        "weighted_7d": 4178.4,
+        "requests_5h": 112,
+        "requests_7d": 5502,
+        "weighted_5h": 111.3,
+        "weighted_7d": 4237.3,
         "detail_5h": {
           "glm-5.4": {
-            "peak": 0,
+            "peak": 31,
             "off_peak": 81,
-            "weighted": 52.5
+            "weighted": 111.3
           }
         },
         "detail_7d": {
           "glm-5.4": {
-            "peak": 476,
+            "peak": 507,
             "off_peak": 4995,
-            "weighted": 4178.4
+            "weighted": 4237.3
           }
         }
       },
       "qwen": {
-        "requests_5h": 65,
+        "requests_5h": 69,
         "requests_7d": null,
         "requests_30d": null
       },
@@ -113,9 +113,9 @@
     {
       "label": "849***",
       "glm": {
-        "requests_5h": 77,
+        "requests_5h": 78,
         "requests_7d": 7657,
-        "weighted_5h": 64.3,
+        "weighted_5h": 65.4,
         "weighted_7d": 3289.2,
         "detail_5h": {
           "glm-5.4": {
@@ -124,9 +124,9 @@
             "weighted": 61.8
           },
           "glm-5.3-flash": {
-            "peak": 1,
+            "peak": 2,
             "off_peak": 4,
-            "weighted": 2.5
+            "weighted": 3.6
           }
         },
         "detail_7d": {
