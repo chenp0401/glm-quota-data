@@ -1,8 +1,8 @@
 {
   "ok": true,
   "schema": 5,
-  "updated_ms": 1796002206000,
-  "updated_str": "2026-11-30 09:30:06",
+  "updated_ms": 1796004006000,
+  "updated_str": "2026-11-30 10:00:06",
   "plans": [
     {
       "key": "glm",
@@ -71,22 +71,22 @@
     },
     "qwen": {
       "5h": {
-        "start": 1795984206,
-        "end": 1796002206,
-        "start_str": "11-30 04:30",
-        "end_str": "11-30 09:30"
+        "start": 1795986006,
+        "end": 1796004006,
+        "start_str": "11-30 05:00",
+        "end_str": "11-30 10:00"
       },
       "7d": {
-        "start": 1795397406,
-        "end": 1796002206,
-        "start_str": "11-23 09:30",
-        "end_str": "11-30 09:30"
+        "start": 1795399206,
+        "end": 1796004006,
+        "start_str": "11-23 10:00",
+        "end_str": "11-30 10:00"
       },
       "30d": {
-        "start": 1793410206,
-        "end": 1796002206,
-        "start_str": "10-31 09:30",
-        "end_str": "11-30 09:30"
+        "start": 1793412006,
+        "end": 1796004006,
+        "start_str": "10-31 10:00",
+        "end_str": "11-30 10:00"
       }
     }
   },
@@ -94,22 +94,27 @@
     {
       "label": "whoam***",
       "glm": {
-        "requests_5h": 8,
-        "weighted_5h": 8.5,
+        "requests_5h": 32,
+        "weighted_5h": 27.0,
         "detail_5h": {
           "glm-5.3": {
             "peak": 0,
-            "off_peak": 8,
-            "weighted": 8.5
+            "off_peak": 15,
+            "weighted": 15.2
+          },
+          "glm-5.4": {
+            "peak": 0,
+            "off_peak": 17,
+            "weighted": 11.8
           }
         },
-        "requests_7d": 341,
-        "weighted_7d": 445.7,
+        "requests_7d": 365,
+        "weighted_7d": 464.2,
         "detail_7d": {
           "glm-5.3": {
             "peak": 2,
-            "off_peak": 26,
-            "weighted": 33.6
+            "off_peak": 33,
+            "weighted": 40.3
           },
           "glm-5.3-flash": {
             "peak": 160,
@@ -118,12 +123,12 @@
           },
           "glm-5.4": {
             "peak": 54,
-            "off_peak": 0,
-            "weighted": 129.8
+            "off_peak": 17,
+            "weighted": 141.6
           }
         },
-        "weighted_raw_5h": 8.5,
-        "weighted_raw_7d": 445.7
+        "weighted_raw_5h": 27.0,
+        "weighted_raw_7d": 464.2
       },
       "qwen": {},
       "partial": {
