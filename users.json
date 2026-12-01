@@ -1,8 +1,8 @@
 {
   "ok": true,
   "schema": 10,
-  "updated_ms": 1796128212000,
-  "updated_str": "2026-12-01 20:30:12",
+  "updated_ms": 1796130010000,
+  "updated_str": "2026-12-01 21:00:10",
   "plans": [
     {
       "key": "glm",
@@ -67,10 +67,10 @@
     },
     "qwen": {
       "5h": {
-        "start": 1796110212,
-        "end": 1796128212,
-        "start_str": "12-01 15:30",
-        "end_str": "12-01 20:30",
+        "start": 1796112010,
+        "end": 1796130010,
+        "start_str": "12-01 16:00",
+        "end_str": "12-01 21:00",
         "rolling": true
       },
       "7d": null,
@@ -95,7 +95,7 @@
         }
       },
       "qwen": {
-        "requests_5h": 125,
+        "requests_5h": 116,
         "requests_7d": null,
         "requests_30d": null
       },
@@ -107,27 +107,32 @@
     {
       "label": "849***",
       "glm": {
-        "requests_5h": 49,
-        "requests_7d": 826,
-        "weighted_5h": 22.0,
-        "weighted_7d": 811.1,
+        "requests_5h": 94,
+        "requests_7d": 871,
+        "weighted_5h": 45.3,
+        "weighted_7d": 834.4,
         "detail_5h": {
           "glm-5.3-flash": {
             "peak": 0,
-            "off_peak": 49,
-            "weighted": 22.0
+            "off_peak": 88,
+            "weighted": 39.0
+          },
+          "glm-5.3": {
+            "peak": 0,
+            "off_peak": 6,
+            "weighted": 6.3
           }
         },
         "detail_7d": {
           "glm-5.3-flash": {
             "peak": 63,
-            "off_peak": 238,
-            "weighted": 165.1
+            "off_peak": 277,
+            "weighted": 182.1
           },
           "glm-5.3": {
             "peak": 0,
-            "off_peak": 479,
-            "weighted": 580.3
+            "off_peak": 485,
+            "weighted": 586.6
           },
           "glm-5.4": {
             "peak": 15,
@@ -137,7 +142,7 @@
         }
       },
       "qwen": {
-        "requests_5h": 17,
+        "requests_5h": 26,
         "requests_7d": null,
         "requests_30d": null
       },
