@@ -1,8 +1,8 @@
 {
   "ok": true,
   "level": "MAX",
-  "updated_ms": 1796220007275,
-  "updated_str": "2026-12-02 22:00:07",
+  "updated_ms": 1796221807110,
+  "updated_str": "2026-12-02 22:30:07",
   "windows": [
     {
       "key": "5h",
@@ -10,7 +10,7 @@
       "used_pct": 12,
       "reset_ms": 1796228550683,
       "reset_str": "12-03 00:22",
-      "remain_sec": 8543
+      "remain_sec": 6743
     },
     {
       "key": "7d",
@@ -18,7 +18,7 @@
       "used_pct": 28,
       "reset_ms": 1796272067983,
       "reset_str": "12-03 12:27",
-      "remain_sec": 52060
+      "remain_sec": 50260
     }
   ],
   "mcp": {
