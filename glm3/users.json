@@ -1,8 +1,8 @@
 {
   "ok": true,
   "schema": 5,
-  "updated_ms": 1796209209000,
-  "updated_str": "2026-12-02 19:00:09",
+  "updated_ms": 1796211008000,
+  "updated_str": "2026-12-02 19:30:08",
   "plans": [
     {
       "key": "glm",
@@ -71,41 +71,24 @@
     },
     "qwen": {
       "5h": {
-        "start": 1796191209,
-        "end": 1796209209,
-        "start_str": "12-02 14:00",
-        "end_str": "12-02 19:00"
+        "start": 1796193008,
+        "end": 1796211008,
+        "start_str": "12-02 14:30",
+        "end_str": "12-02 19:30"
       },
       "7d": {
-        "start": 1795604409,
-        "end": 1796209209,
-        "start_str": "11-25 19:00",
-        "end_str": "12-02 19:00"
+        "start": 1795606208,
+        "end": 1796211008,
+        "start_str": "11-25 19:30",
+        "end_str": "12-02 19:30"
       },
       "30d": {
-        "start": 1793617209,
-        "end": 1796209209,
-        "start_str": "11-02 19:00",
-        "end_str": "12-02 19:00"
+        "start": 1793619008,
+        "end": 1796211008,
+        "start_str": "11-02 19:30",
+        "end_str": "12-02 19:30"
       }
     }
   },
-  "users": [
-    {
-      "label": "dale***",
-      "glm": {
-        "requests_5h": 0,
-        "weighted_5h": 0.0,
-        "requests_7d": 0,
-        "weighted_7d": 0.0,
-        "weighted_raw_5h": 0.0,
-        "weighted_raw_7d": 0.0
-      },
-      "qwen": {
-        "requests_5h": 0,
-        "requests_7d": 0,
-        "requests_30d": 85
-      }
-    }
-  ]
+  "users": []
 }
