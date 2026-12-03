@@ -1,8 +1,8 @@
 {
   "ok": true,
   "schema": 5,
-  "updated_ms": 1796295606000,
-  "updated_str": "2026-12-03 19:00:06",
+  "updated_ms": 1796297406000,
+  "updated_str": "2026-12-03 19:30:06",
   "plans": [
     {
       "key": "glm",
@@ -71,22 +71,22 @@
     },
     "qwen": {
       "5h": {
-        "start": 1796277606,
-        "end": 1796295606,
-        "start_str": "12-03 14:00",
-        "end_str": "12-03 19:00"
+        "start": 1796279406,
+        "end": 1796297406,
+        "start_str": "12-03 14:30",
+        "end_str": "12-03 19:30"
       },
       "7d": {
-        "start": 1795690806,
-        "end": 1796295606,
-        "start_str": "11-26 19:00",
-        "end_str": "12-03 19:00"
+        "start": 1795692606,
+        "end": 1796297406,
+        "start_str": "11-26 19:30",
+        "end_str": "12-03 19:30"
       },
       "30d": {
-        "start": 1793703606,
-        "end": 1796295606,
-        "start_str": "11-03 19:00",
-        "end_str": "12-03 19:00"
+        "start": 1793705406,
+        "end": 1796297406,
+        "start_str": "11-03 19:30",
+        "end_str": "12-03 19:30"
       }
     }
   },
@@ -125,26 +125,26 @@
     {
       "label": "dale***",
       "glm": {
-        "requests_5h": 5,
-        "weighted_5h": 3.4,
+        "requests_5h": 208,
+        "weighted_5h": 76.5,
         "detail_5h": {
           "glm-5.3-flash": {
             "peak": 2,
-            "off_peak": 3,
-            "weighted": 3.4
+            "off_peak": 206,
+            "weighted": 76.5
           }
         },
-        "requests_7d": 146,
-        "weighted_7d": 149.7,
+        "requests_7d": 350,
+        "weighted_7d": 223.2,
         "detail_7d": {
           "glm-5.3-flash": {
             "peak": 134,
-            "off_peak": 12,
-            "weighted": 149.7
+            "off_peak": 216,
+            "weighted": 223.2
           }
         },
-        "weighted_raw_5h": 3.4,
-        "weighted_raw_7d": 149.7
+        "weighted_raw_5h": 76.5,
+        "weighted_raw_7d": 223.2
       },
       "qwen": {
         "requests_5h": 0,
