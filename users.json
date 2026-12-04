@@ -1,8 +1,8 @@
 {
   "ok": true,
   "schema": 10,
-  "updated_ms": 1796373009000,
-  "updated_str": "2026-12-04 16:30:09",
+  "updated_ms": 1796374809000,
+  "updated_str": "2026-12-04 17:00:09",
   "plans": [
     {
       "key": "glm",
@@ -67,10 +67,10 @@
     },
     "qwen": {
       "5h": {
-        "start": 1796355009,
-        "end": 1796373009,
-        "start_str": "12-04 11:30",
-        "end_str": "12-04 16:30",
+        "start": 1796356809,
+        "end": 1796374809,
+        "start_str": "12-04 12:00",
+        "end_str": "12-04 17:00",
         "rolling": true
       },
       "7d": null,
@@ -81,22 +81,22 @@
     {
       "label": "hzq***",
       "glm": {
-        "requests_5h": 14,
-        "requests_7d": 1334,
-        "weighted_5h": 24.4,
-        "weighted_7d": 1582.7,
+        "requests_5h": 27,
+        "requests_7d": 1347,
+        "weighted_5h": 48.6,
+        "weighted_7d": 1607.0,
         "detail_5h": {
           "glm-5.4": {
-            "peak": 11,
+            "peak": 24,
             "off_peak": 3,
-            "weighted": 24.4
+            "weighted": 48.6
           }
         },
         "detail_7d": {
           "glm-5.4": {
-            "peak": 572,
+            "peak": 585,
             "off_peak": 762,
-            "weighted": 1582.7
+            "weighted": 1607.0
           }
         }
       },
@@ -113,22 +113,22 @@
     {
       "label": "849***",
       "glm": {
-        "requests_5h": 97,
-        "requests_7d": 7273,
-        "weighted_5h": 91.5,
-        "weighted_7d": 3927.5,
+        "requests_5h": 126,
+        "requests_7d": 7305,
+        "weighted_5h": 123.0,
+        "weighted_7d": 3962.2,
         "detail_5h": {
           "glm-5.3-flash": {
-            "peak": 78,
+            "peak": 107,
             "off_peak": 19,
-            "weighted": 91.5
+            "weighted": 123.0
           }
         },
         "detail_7d": {
           "glm-5.3-flash": {
-            "peak": 316,
+            "peak": 348,
             "off_peak": 6341,
-            "weighted": 3173.7
+            "weighted": 3208.5
           },
           "glm-5.3": {
             "peak": 0,
@@ -143,7 +143,7 @@
         }
       },
       "qwen": {
-        "requests_5h": 8,
+        "requests_5h": 0,
         "requests_7d": null,
         "requests_30d": null
       },
