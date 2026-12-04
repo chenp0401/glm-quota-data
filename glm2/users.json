@@ -1,8 +1,8 @@
 {
   "ok": true,
   "schema": 5,
-  "updated_ms": 1796358606000,
-  "updated_str": "2026-12-04 12:30:06",
+  "updated_ms": 1796360406000,
+  "updated_str": "2026-12-04 13:00:06",
   "plans": [
     {
       "key": "glm",
@@ -71,22 +71,22 @@
     },
     "qwen": {
       "5h": {
-        "start": 1796340606,
-        "end": 1796358606,
-        "start_str": "12-04 07:30",
-        "end_str": "12-04 12:30"
+        "start": 1796342406,
+        "end": 1796360406,
+        "start_str": "12-04 08:00",
+        "end_str": "12-04 13:00"
       },
       "7d": {
-        "start": 1795753806,
-        "end": 1796358606,
-        "start_str": "11-27 12:30",
-        "end_str": "12-04 12:30"
+        "start": 1795755606,
+        "end": 1796360406,
+        "start_str": "11-27 13:00",
+        "end_str": "12-04 13:00"
       },
       "30d": {
-        "start": 1793766606,
-        "end": 1796358606,
-        "start_str": "11-04 12:30",
-        "end_str": "12-04 12:30"
+        "start": 1793768406,
+        "end": 1796360406,
+        "start_str": "11-04 13:00",
+        "end_str": "12-04 13:00"
       }
     }
   },
@@ -94,36 +94,36 @@
     {
       "label": "dale***",
       "glm": {
-        "requests_5h": 146,
+        "requests_5h": 239,
         "weighted_5h": 64.0,
         "detail_5h": {
           "glm-5.3-flash": {
             "peak": 0,
-            "off_peak": 21,
-            "weighted": 5.6
+            "off_peak": 114,
+            "weighted": 21.9
           },
           "glm-5.4": {
             "peak": 0,
             "off_peak": 125,
-            "weighted": 58.3
+            "weighted": 42.1
           }
         },
-        "requests_7d": 2135,
+        "requests_7d": 2228,
         "weighted_7d": 240.0,
         "detail_7d": {
           "glm-5.3-flash": {
             "peak": 134,
-            "off_peak": 1762,
-            "weighted": 201.4
+            "off_peak": 1855,
+            "weighted": 202.8
           },
           "glm-5.4": {
             "peak": 0,
             "off_peak": 239,
-            "weighted": 58.3
+            "weighted": 42.1
           }
         },
-        "weighted_raw_5h": 86.7,
-        "weighted_raw_7d": 929.4
+        "weighted_raw_5h": 120.2,
+        "weighted_raw_7d": 962.9
       },
       "qwen": {
         "requests_5h": 0,
