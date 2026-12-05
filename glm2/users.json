@@ -1,8 +1,8 @@
 {
   "ok": true,
   "schema": 5,
-  "updated_ms": 1796477407000,
-  "updated_str": "2026-12-05 21:30:07",
+  "updated_ms": 1796479208000,
+  "updated_str": "2026-12-05 22:00:08",
   "plans": [
     {
       "key": "glm",
@@ -71,22 +71,22 @@
     },
     "qwen": {
       "5h": {
-        "start": 1796459407,
-        "end": 1796477407,
-        "start_str": "12-05 16:30",
-        "end_str": "12-05 21:30"
+        "start": 1796461208,
+        "end": 1796479208,
+        "start_str": "12-05 17:00",
+        "end_str": "12-05 22:00"
       },
       "7d": {
-        "start": 1795872607,
-        "end": 1796477407,
-        "start_str": "11-28 21:30",
-        "end_str": "12-05 21:30"
+        "start": 1795874408,
+        "end": 1796479208,
+        "start_str": "11-28 22:00",
+        "end_str": "12-05 22:00"
       },
       "30d": {
-        "start": 1793885407,
-        "end": 1796477407,
-        "start_str": "11-05 21:30",
-        "end_str": "12-05 21:30"
+        "start": 1793887208,
+        "end": 1796479208,
+        "start_str": "11-05 22:00",
+        "end_str": "12-05 22:00"
       }
     }
   },
@@ -94,21 +94,21 @@
     {
       "label": "dale***",
       "glm": {
-        "requests_5h": 15,
-        "weighted_5h": 5.6,
+        "requests_5h": 17,
+        "weighted_5h": 6.3,
         "detail_5h": {
           "glm-5.3-flash": {
             "peak": 0,
-            "off_peak": 15,
-            "weighted": 5.6
+            "off_peak": 17,
+            "weighted": 6.3
           }
         },
-        "requests_7d": 6120,
+        "requests_7d": 6122,
         "weighted_7d": 240.0,
         "detail_7d": {
           "glm-5.3-flash": {
             "peak": 878,
-            "off_peak": 5003,
+            "off_peak": 5005,
             "weighted": 227.6
           },
           "glm-5.4": {
@@ -117,8 +117,8 @@
             "weighted": 12.4
           }
         },
-        "weighted_raw_5h": 5.6,
-        "weighted_raw_7d": 2901.1
+        "weighted_raw_5h": 6.3,
+        "weighted_raw_7d": 2901.8
       },
       "qwen": {
         "requests_5h": 0,
