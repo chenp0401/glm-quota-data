@@ -1,8 +1,8 @@
 {
   "ok": true,
   "schema": 5,
-  "updated_ms": 1796488206000,
-  "updated_str": "2026-12-06 00:30:06",
+  "updated_ms": 1796490006000,
+  "updated_str": "2026-12-06 01:00:06",
   "plans": [
     {
       "key": "glm",
@@ -57,10 +57,10 @@
   "windows": {
     "glm": {
       "5h": {
-        "start": 1796471341,
-        "end": 1796489341,
-        "start_str": "12-05 19:49",
-        "end_str": "12-06 00:49"
+        "start": 1796490006,
+        "end": 1796490006,
+        "start_str": "12-06 01:00",
+        "end_str": "12-06 01:00"
       },
       "7d": {
         "start": 1796272067,
@@ -71,22 +71,22 @@
     },
     "qwen": {
       "5h": {
-        "start": 1796470206,
-        "end": 1796488206,
-        "start_str": "12-05 19:30",
-        "end_str": "12-06 00:30"
+        "start": 1796472006,
+        "end": 1796490006,
+        "start_str": "12-05 20:00",
+        "end_str": "12-06 01:00"
       },
       "7d": {
-        "start": 1795883406,
-        "end": 1796488206,
-        "start_str": "11-29 00:30",
-        "end_str": "12-06 00:30"
+        "start": 1795885206,
+        "end": 1796490006,
+        "start_str": "11-29 01:00",
+        "end_str": "12-06 01:00"
       },
       "30d": {
-        "start": 1793896206,
-        "end": 1796488206,
-        "start_str": "11-06 00:30",
-        "end_str": "12-06 00:30"
+        "start": 1793898006,
+        "end": 1796490006,
+        "start_str": "11-06 01:00",
+        "end_str": "12-06 01:00"
       }
     }
   },
@@ -94,15 +94,8 @@
     {
       "label": "dale***",
       "glm": {
-        "requests_5h": 231,
-        "weighted_5h": 83.4,
-        "detail_5h": {
-          "glm-5.3-flash": {
-            "peak": 0,
-            "off_peak": 231,
-            "weighted": 83.4
-          }
-        },
+        "requests_5h": 0,
+        "weighted_5h": 0.0,
         "requests_7d": 6336,
         "weighted_7d": 240.0,
         "detail_7d": {
@@ -117,7 +110,7 @@
             "weighted": 12.0
           }
         },
-        "weighted_raw_5h": 83.4,
+        "weighted_raw_5h": 0.0,
         "weighted_raw_7d": 2978.9
       },
       "qwen": {
