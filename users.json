@@ -1,8 +1,8 @@
 {
   "ok": true,
   "schema": 10,
-  "updated_ms": 1796724010000,
-  "updated_str": "2026-12-08 18:00:10",
+  "updated_ms": 1796725810000,
+  "updated_str": "2026-12-08 18:30:10",
   "plans": [
     {
       "key": "glm",
@@ -67,10 +67,10 @@
     },
     "qwen": {
       "5h": {
-        "start": 1796706010,
-        "end": 1796724010,
-        "start_str": "12-08 13:00",
-        "end_str": "12-08 18:00",
+        "start": 1796707810,
+        "end": 1796725810,
+        "start_str": "12-08 13:30",
+        "end_str": "12-08 18:30",
         "rolling": true
       },
       "7d": null,
@@ -81,22 +81,22 @@
     {
       "label": "hzq***",
       "glm": {
-        "requests_5h": 8,
-        "requests_7d": 15,
-        "weighted_5h": 15.9,
-        "weighted_7d": 20.6,
+        "requests_5h": 15,
+        "requests_7d": 22,
+        "weighted_5h": 20.4,
+        "weighted_7d": 25.1,
         "detail_5h": {
           "glm-5.4": {
             "peak": 8,
-            "off_peak": 0,
-            "weighted": 15.9
+            "off_peak": 7,
+            "weighted": 20.4
           }
         },
         "detail_7d": {
           "glm-5.4": {
             "peak": 8,
-            "off_peak": 7,
-            "weighted": 20.6
+            "off_peak": 14,
+            "weighted": 25.1
           }
         }
       },
@@ -113,22 +113,22 @@
     {
       "label": "849***",
       "glm": {
-        "requests_5h": 53,
-        "requests_7d": 62,
-        "weighted_5h": 57.5,
-        "weighted_7d": 61.5,
+        "requests_5h": 90,
+        "requests_7d": 99,
+        "weighted_5h": 70.9,
+        "weighted_7d": 74.9,
         "detail_5h": {
           "glm-5.3-flash": {
             "peak": 53,
-            "off_peak": 0,
-            "weighted": 57.5
+            "off_peak": 37,
+            "weighted": 70.9
           }
         },
         "detail_7d": {
           "glm-5.3-flash": {
             "peak": 54,
-            "off_peak": 8,
-            "weighted": 61.5
+            "off_peak": 45,
+            "weighted": 74.9
           }
         }
       },
