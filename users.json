@@ -1,8 +1,8 @@
 {
   "ok": true,
   "schema": 10,
-  "updated_ms": 1796967010000,
-  "updated_str": "2026-12-11 13:30:10",
+  "updated_ms": 1796968811000,
+  "updated_str": "2026-12-11 14:00:11",
   "plans": [
     {
       "key": "glm",
@@ -53,10 +53,10 @@
   "windows": {
     "glm": {
       "5h": {
-        "start": 1796949236,
-        "end": 1796967236,
-        "start_str": "12-11 08:33",
-        "end_str": "12-11 13:33"
+        "start": 1796967285,
+        "end": 1796985285,
+        "start_str": "12-11 13:34",
+        "end_str": "12-11 18:34"
       },
       "7d": {
         "start": 1796691634,
@@ -67,10 +67,10 @@
     },
     "qwen": {
       "5h": {
-        "start": 1796949010,
-        "end": 1796967010,
-        "start_str": "12-11 08:30",
-        "end_str": "12-11 13:30",
+        "start": 1796950811,
+        "end": 1796968811,
+        "start_str": "12-11 09:00",
+        "end_str": "12-11 14:00",
         "rolling": true
       },
       "7d": null,
@@ -81,17 +81,11 @@
     {
       "label": "hzq***",
       "glm": {
-        "requests_5h": 353,
+        "requests_5h": 0,
         "requests_7d": 734,
-        "weighted_5h": 221.5,
+        "weighted_5h": 0.0,
         "weighted_7d": 514.8,
-        "detail_5h": {
-          "glm-5.4": {
-            "peak": 0,
-            "off_peak": 353,
-            "weighted": 221.5
-          }
-        },
+        "detail_5h": {},
         "detail_7d": {
           "glm-5.4": {
             "peak": 38,
@@ -113,17 +107,11 @@
     {
       "label": "849***",
       "glm": {
-        "requests_5h": 33,
+        "requests_5h": 0,
         "requests_7d": 1987,
-        "weighted_5h": 12.0,
+        "weighted_5h": 0.0,
         "weighted_7d": 902.6,
-        "detail_5h": {
-          "glm-5.3-flash": {
-            "peak": 0,
-            "off_peak": 33,
-            "weighted": 12.0
-          }
-        },
+        "detail_5h": {},
         "detail_7d": {
           "glm-5.3-flash": {
             "peak": 136,
@@ -138,7 +126,7 @@
         }
       },
       "qwen": {
-        "requests_5h": 111,
+        "requests_5h": 67,
         "requests_7d": null,
         "requests_30d": null
       },
