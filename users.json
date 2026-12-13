@@ -1,8 +1,8 @@
 {
   "ok": true,
   "schema": 10,
-  "updated_ms": 1797179411000,
-  "updated_str": "2026-12-14 00:30:11",
+  "updated_ms": 1797181210000,
+  "updated_str": "2026-12-14 01:00:10",
   "plans": [
     {
       "key": "glm",
@@ -67,10 +67,10 @@
     },
     "qwen": {
       "5h": {
-        "start": 1797161411,
-        "end": 1797179411,
-        "start_str": "12-13 19:30",
-        "end_str": "12-14 00:30",
+        "start": 1797163210,
+        "end": 1797181210,
+        "start_str": "12-13 20:00",
+        "end_str": "12-14 01:00",
         "rolling": true
       },
       "7d": null,
@@ -113,22 +113,22 @@
     {
       "label": "849***",
       "glm": {
-        "requests_5h": 442,
-        "requests_7d": 7375,
-        "weighted_5h": 167.2,
-        "weighted_7d": 3164.0,
+        "requests_5h": 467,
+        "requests_7d": 7400,
+        "weighted_5h": 176.2,
+        "weighted_7d": 3173.1,
         "detail_5h": {
           "glm-5.3-flash": {
             "peak": 0,
-            "off_peak": 442,
-            "weighted": 167.2
+            "off_peak": 467,
+            "weighted": 176.2
           }
         },
         "detail_7d": {
           "glm-5.3-flash": {
             "peak": 222,
-            "off_peak": 6381,
-            "weighted": 2559.7
+            "off_peak": 6406,
+            "weighted": 2568.8
           },
           "glm-5.3": {
             "peak": 0,
@@ -143,7 +143,7 @@
         }
       },
       "qwen": {
-        "requests_5h": 796,
+        "requests_5h": 798,
         "requests_7d": null,
         "requests_30d": null
       },
