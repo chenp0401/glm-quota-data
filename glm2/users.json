@@ -1,13 +1,13 @@
 {
   "ok": true,
   "schema": 5,
-  "updated_ms": 1797318007000,
-  "updated_str": "2026-12-15 15:00:07",
+  "updated_ms": 1795150802000,
+  "updated_str": "2026-11-20 13:00:02",
   "plans": [
     {
       "key": "glm",
       "label": "GLM Coding Plan 2",
-      "model": "glm-5.3 + flash + glm-5.4",
+      "model": "glm-5.3 + flash",
       "windows": [
         "5h",
         "7d"
@@ -17,8 +17,8 @@
         "7d": 8000
       },
       "share": {
-        "5h": 1600,
-        "7d": 8000
+        "5h": 800,
+        "7d": 4000
       },
       "billing": {
         "peak": "工作日 14:00–18:00 (UTC+8)",
@@ -30,10 +30,6 @@
           "GLM-5.3-Flash": {
             "peak": 1.2,
             "off_peak": 0.4
-          },
-          "GLM-5.4": {
-            "peak": 2.0,
-            "off_peak": 0.67
           }
         },
         "unit": "等效 prompts",
@@ -57,36 +53,48 @@
   "windows": {
     "glm": {
       "5h": {
-        "start": 1797313908,
-        "end": 1797331908,
-        "start_str": "12-15 13:51",
-        "end_str": "12-15 18:51"
+        "start": 1795134171,
+        "end": 1795152171,
+        "start_str": "11-20 08:22",
+        "end_str": "11-20 13:22"
       },
       "7d": {
-        "start": 1797263234,
-        "end": 1797868034,
-        "start_str": "12-14 23:47",
-        "end_str": "12-21 23:47"
+        "start": 1795062467,
+        "end": 1795667267,
+        "start_str": "11-19 12:27",
+        "end_str": "11-26 12:27"
       }
     },
     "qwen": {
       "5h": {
-        "start": 1797300007,
-        "end": 1797318007,
-        "start_str": "12-15 10:00",
-        "end_str": "12-15 15:00"
+        "start": 1795132802,
+        "end": 1795150802,
+        "start_str": "11-20 08:00",
+        "end_str": "11-20 13:00",
+        "used": 67,
+        "total": 6000,
+        "used_pct": 1,
+        "rolling": true
       },
       "7d": {
-        "start": 1796713207,
-        "end": 1797318007,
-        "start_str": "12-08 15:00",
-        "end_str": "12-15 15:00"
+        "start": 1794758400,
+        "end": 1795363200,
+        "start_str": "11-16 00:00",
+        "end_str": "11-23 00:00",
+        "used": 4605,
+        "total": 45000,
+        "used_pct": 10,
+        "rolling": false
       },
       "30d": {
-        "start": 1794726007,
-        "end": 1797318007,
-        "start_str": "11-15 15:00",
-        "end_str": "12-15 15:00"
+        "start": 1793635200,
+        "end": 1796227200,
+        "start_str": "11-03 00:00",
+        "end_str": "12-03 00:00",
+        "used": 20706,
+        "total": 90000,
+        "used_pct": 23,
+        "rolling": false
       }
     }
   },
@@ -94,24 +102,33 @@
     {
       "label": "dale***",
       "glm": {
-        "requests_5h": 0,
-        "weighted_5h": 0.0,
-        "requests_7d": 0,
-        "weighted_7d": 0.0,
-        "weighted_raw_5h": 0.0,
-        "weighted_raw_7d": 0.0
+        "requests_5h": 473,
+        "weighted_5h": 816.0,
+        "detail_5h": {
+          "glm-5.3": {
+            "peak": 0,
+            "off_peak": 473,
+            "weighted": 816.0
+          }
+        },
+        "requests_7d": 1415,
+        "weighted_7d": 3200.0,
+        "detail_7d": {
+          "glm-5.3": {
+            "peak": 102,
+            "off_peak": 1313,
+            "weighted": 3200.0
+          }
+        },
+        "weighted_raw_5h": 454.6,
+        "weighted_raw_7d": 1555.4
       },
       "qwen": {
         "requests_5h": 0,
-        "requests_7d": 175,
-        "requests_30d": 303
+        "requests_7d": 0,
+        "requests_30d": 85
       },
-      "partial": {
-        "glm": [
-          "5h",
-          "7d"
-        ]
-      }
+      "suspended": 1795152171
     },
     {
       "label": "chent***",
