@@ -1,8 +1,8 @@
 {
   "ok": true,
   "schema": 10,
-  "updated_ms": 1797305411000,
-  "updated_str": "2026-12-15 11:30:11",
+  "updated_ms": 1797307211000,
+  "updated_str": "2026-12-15 12:00:11",
   "plans": [
     {
       "key": "glm",
@@ -67,10 +67,10 @@
     },
     "qwen": {
       "5h": {
-        "start": 1797287411,
-        "end": 1797305411,
-        "start_str": "12-15 06:30",
-        "end_str": "12-15 11:30",
+        "start": 1797289211,
+        "end": 1797307211,
+        "start_str": "12-15 07:00",
+        "end_str": "12-15 12:00",
         "rolling": true
       },
       "7d": null,
@@ -81,22 +81,22 @@
     {
       "label": "hzq***",
       "glm": {
-        "requests_5h": 48,
-        "requests_7d": 48,
-        "weighted_5h": 30.4,
-        "weighted_7d": 30.4,
+        "requests_5h": 53,
+        "requests_7d": 53,
+        "weighted_5h": 33.9,
+        "weighted_7d": 33.9,
         "detail_5h": {
           "glm-5.4": {
             "peak": 0,
-            "off_peak": 48,
-            "weighted": 30.4
+            "off_peak": 53,
+            "weighted": 33.9
           }
         },
         "detail_7d": {
           "glm-5.4": {
             "peak": 0,
-            "off_peak": 48,
-            "weighted": 30.4
+            "off_peak": 53,
+            "weighted": 33.9
           }
         }
       },
@@ -113,27 +113,27 @@
     {
       "label": "849***",
       "glm": {
-        "requests_5h": 6,
-        "requests_7d": 6,
-        "weighted_5h": 2.2,
-        "weighted_7d": 2.2,
+        "requests_5h": 58,
+        "requests_7d": 58,
+        "weighted_5h": 21.0,
+        "weighted_7d": 21.0,
         "detail_5h": {
           "glm-5.3-flash": {
             "peak": 0,
-            "off_peak": 6,
-            "weighted": 2.2
+            "off_peak": 58,
+            "weighted": 21.0
           }
         },
         "detail_7d": {
           "glm-5.3-flash": {
             "peak": 0,
-            "off_peak": 6,
-            "weighted": 2.2
+            "off_peak": 58,
+            "weighted": 21.0
           }
         }
       },
       "qwen": {
-        "requests_5h": 98,
+        "requests_5h": 150,
         "requests_7d": null,
         "requests_30d": null
       },
