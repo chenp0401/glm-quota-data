@@ -1,36 +1,36 @@
 {
   "ok": true,
   "level": "MAX",
-  "updated_ms": 1797517813510,
-  "updated_str": "2026-12-17 22:30:13",
+  "updated_ms": 1797519614880,
+  "updated_str": "2026-12-17 23:00:14",
   "windows": [
     {
       "key": "5h",
       "label": "5 小时",
-      "used_pct": 5,
-      "reset_ms": 1797517870520,
-      "reset_str": "12-17 22:31",
-      "remain_sec": 57
+      "used_pct": 2,
+      "reset_ms": 1797535873039,
+      "reset_str": "12-18 03:31",
+      "remain_sec": 16258
     },
     {
       "key": "7d",
       "label": "7 天",
-      "used_pct": 12,
+      "used_pct": 13,
       "reset_ms": 1797901234984,
       "reset_str": "12-22 09:00",
-      "remain_sec": 383421
+      "remain_sec": 381620
     }
   ],
   "mcp": {
-    "used": 46,
+    "used": 47,
     "total": 4000,
     "pct": 1,
-    "remain": 3954,
+    "remain": 3953,
     "reset_str": "01-13 19:48",
     "details": [
       {
         "modelCode": "search-prime",
-        "usage": 25
+        "usage": 26
       },
       {
         "modelCode": "web-reader",
