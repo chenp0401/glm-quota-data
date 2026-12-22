@@ -1,8 +1,8 @@
 {
   "ok": true,
   "schema": 10,
-  "updated_ms": 1797895808000,
-  "updated_str": "2026-12-22 07:30:08",
+  "updated_ms": 1797897608000,
+  "updated_str": "2026-12-22 08:00:08",
   "plans": [
     {
       "key": "glm",
@@ -67,10 +67,10 @@
     },
     "qwen": {
       "5h": {
-        "start": 1797877808,
-        "end": 1797895808,
-        "start_str": "12-22 02:30",
-        "end_str": "12-22 07:30",
+        "start": 1797879608,
+        "end": 1797897608,
+        "start_str": "12-22 03:00",
+        "end_str": "12-22 08:00",
         "rolling": true
       },
       "7d": null,
@@ -132,7 +132,7 @@
         }
       },
       "qwen": {
-        "requests_5h": 36,
+        "requests_5h": 40,
         "requests_7d": null,
         "requests_30d": null
       },
