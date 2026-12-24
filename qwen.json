@@ -2,41 +2,41 @@
   "ok": true,
   "provider": "阿里云百炼 Coding Plan",
   "level": "PRO",
-  "updated_ms": 1798097412585,
-  "updated_str": "2026-12-24 15:30:12",
+  "updated_ms": 1798099213363,
+  "updated_str": "2026-12-24 16:00:13",
   "windows": [
     {
       "key": "5h",
       "label": "5 小时",
-      "used": 21,
+      "used": 18,
       "total": 6000,
       "used_pct": 0,
       "rolling": true,
-      "reset_ms": 1798097413000,
-      "reset_str": "12-24 15:30",
+      "reset_ms": 1798099214000,
+      "reset_str": "12-24 16:00",
       "remain_sec": 0
     },
     {
       "key": "7d",
       "label": "7 天",
-      "used": 2108,
+      "used": 2113,
       "total": 45000,
       "used_pct": 5,
       "rolling": false,
       "reset_ms": 1798387200000,
       "reset_str": "12-28 00:00",
-      "remain_sec": 289787
+      "remain_sec": 287986
     },
     {
       "key": "30d",
       "label": "30 天",
-      "used": 26370,
+      "used": 26375,
       "total": 90000,
       "used_pct": 29,
       "rolling": false,
       "reset_ms": 1798905600000,
       "reset_str": "01-03 00:00",
-      "remain_sec": 808187
+      "remain_sec": 806386
     }
   ]
 }
