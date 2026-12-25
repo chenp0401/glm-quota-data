@@ -1,8 +1,8 @@
 {
   "ok": true,
   "schema": 10,
-  "updated_ms": 1798198210000,
-  "updated_str": "2026-12-25 19:30:10",
+  "updated_ms": 1798200012000,
+  "updated_str": "2026-12-25 20:00:12",
   "plans": [
     {
       "key": "glm",
@@ -67,10 +67,10 @@
     },
     "qwen": {
       "5h": {
-        "start": 1798180210,
-        "end": 1798198210,
-        "start_str": "12-25 14:30",
-        "end_str": "12-25 19:30",
+        "start": 1798182012,
+        "end": 1798200012,
+        "start_str": "12-25 15:00",
+        "end_str": "12-25 20:00",
         "rolling": true
       },
       "7d": null,
@@ -95,7 +95,7 @@
         }
       },
       "qwen": {
-        "requests_5h": 74,
+        "requests_5h": 109,
         "requests_7d": null,
         "requests_30d": null
       },
@@ -107,22 +107,22 @@
     {
       "label": "849***",
       "glm": {
-        "requests_5h": 8,
-        "requests_7d": 870,
-        "weighted_5h": 2.9,
-        "weighted_7d": 606.2,
+        "requests_5h": 10,
+        "requests_7d": 872,
+        "weighted_5h": 3.6,
+        "weighted_7d": 606.9,
         "detail_5h": {
           "glm-5.3-flash": {
             "peak": 0,
-            "off_peak": 8,
-            "weighted": 2.9
+            "off_peak": 10,
+            "weighted": 3.6
           }
         },
         "detail_7d": {
           "glm-5.3-flash": {
             "peak": 101,
-            "off_peak": 460,
-            "weighted": 276.1
+            "off_peak": 462,
+            "weighted": 276.9
           },
           "glm-5.4": {
             "peak": 13,
@@ -137,7 +137,7 @@
         }
       },
       "qwen": {
-        "requests_5h": 58,
+        "requests_5h": 60,
         "requests_7d": null,
         "requests_30d": null
       },
@@ -149,22 +149,22 @@
     {
       "label": "dal***",
       "glm": {
-        "requests_5h": 12,
-        "requests_7d": 4412,
-        "weighted_5h": 4.4,
-        "weighted_7d": 3846.9,
+        "requests_5h": 58,
+        "requests_7d": 4458,
+        "weighted_5h": 21.0,
+        "weighted_7d": 3863.4,
         "detail_5h": {
           "glm-5.3-flash": {
             "peak": 0,
-            "off_peak": 12,
-            "weighted": 4.4
+            "off_peak": 58,
+            "weighted": 21.0
           }
         },
         "detail_7d": {
           "glm-5.3-flash": {
             "peak": 1000,
-            "off_peak": 2624,
-            "weighted": 2027.8
+            "off_peak": 2670,
+            "weighted": 2044.4
           },
           "glm-5.3": {
             "peak": 239,
