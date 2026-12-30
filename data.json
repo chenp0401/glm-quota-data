@@ -1,24 +1,24 @@
 {
   "ok": true,
   "level": "MAX",
-  "updated_ms": 1798660812163,
-  "updated_str": "2026-12-31 04:00:12",
+  "updated_ms": 1798662611831,
+  "updated_str": "2026-12-31 04:30:11",
   "windows": [
     {
       "key": "5h",
       "label": "5 小时",
-      "used_pct": 74,
-      "reset_ms": 1798660906732,
-      "reset_str": "12-31 04:01",
-      "remain_sec": 94
+      "used_pct": 5,
+      "reset_ms": 1798678910606,
+      "reset_str": "12-31 09:01",
+      "remain_sec": 16298
     },
     {
       "key": "7d",
       "label": "7 天",
-      "used_pct": 43,
+      "used_pct": 44,
       "reset_ms": 1799118631985,
       "reset_str": "01-05 11:10",
-      "remain_sec": 457819
+      "remain_sec": 456020
     }
   ],
   "mcp": {
